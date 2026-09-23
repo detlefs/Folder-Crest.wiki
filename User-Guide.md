@@ -27,6 +27,7 @@ Use the **Icon inspector** to change:
 Folder Crest's own app icon shows both styles side by side — the shield on the left is engraved into the folder, the one on the right keeps its original colors:
 
 ![Engraved rendering compared to original colors](app_icon_300.png)
+<img src="app_icon_300.png" width="150" height="150" />
 
 Use the **Folder Color inspector** to pick a tint for the whole folder. Combining a folder tint with either rendering style gives you results like these:
 
