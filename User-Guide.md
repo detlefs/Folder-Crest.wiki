@@ -32,7 +32,13 @@ Folder Crest's own app icon shows both styles side by side — the shield on the
 
 Use the **Folder Color inspector** to pick a tint for the whole folder. Combining a folder tint with either rendering style gives you results like these:
 
-![Example folders combining tints, SF Symbols, and images in both rendering styles](carousel.png) If you later change the system folder color in System Settings → Appearance → Folder color, folders you already modified keep the color they were given; Folder Crest itself picks up the new system default after a restart or after Reset All.
+<div align="center">
+
+![Example folders combining tints, SF Symbols, and images in both rendering styles](carousel.png)
+
+</div>
+
+**Note:** If you later change the system folder color in System Settings → Appearance → Folder color, folders you already modified keep the color they were given; Folder Crest itself picks up the new system default after a restart or after Reset All.
 
 ## Applying the icon
 
