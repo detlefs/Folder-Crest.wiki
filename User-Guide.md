@@ -26,8 +26,6 @@ Use the **Icon inspector** to change:
 
 Folder Crest's own app icon shows both styles side by side — the shield on the left is engraved into the folder, the one on the right keeps its original colors:
 
-![Engraved rendering compared to original colors](app_icon_300.png)
-
 <div align="center">
 <img src="app_icon_300.png" width="300" height="300" />
 </div>
